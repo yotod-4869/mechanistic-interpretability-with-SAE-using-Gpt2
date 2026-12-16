@@ -1,0 +1,23 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+
+# Virtual env
+.venv/
+venv/
+
+# OS/editor
+.DS_Store
+.vscode/
+.idea/
+
+# Local prompt files (do not publish)
+prompt.md
+prompt*.md
+
+# Logs/temp
+*.log
+report_simple_model.md
+report_sample_model.md

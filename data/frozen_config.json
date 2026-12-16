@@ -1,0 +1,41 @@
+{
+  "stage": "approved_for_stage2",
+  "approved": true,
+  "provisional": false,
+  "model_name": "gpt2-small",
+  "release": "gpt2-small-res-jb",
+  "sae_id": "blocks.8.hook_resid_pre",
+  "hook_name": "blocks.8.hook_resid_pre",
+  "position": -1,
+  "prompts_sha256": "ae2c9277d4304f12680322cbed1274ab4805ef96be1d04731c9334d47e31e543",
+  "created_utc": "2026-12-16T16:44:53Z",
+  "notes": "Locked for Stage 2/3. past_vs_present latent 20311 s=25; obligation_vs_permission latent 16557 s=20. No retuning on test.",
+  "features": {
+    "past_vs_present": {
+      "feature_id": 20311,
+      "hook_name": "blocks.8.hook_resid_pre",
+      "position_rule": "last_token",
+      "position": -1,
+      "selection_rule": "strict filter cohens_d>=1.0 and steer@10>0 (fallback cohens_d>=1.0 then eligible); score=0.55*cohens_d+0.25*diff+0.10*max(steer@10,0)+0.10*min(confound_same-similar,diff)",
+      "provisional": false,
+      "notes": "Per-prompt target/contrast tokens are defined in data/prompts.json; Stage 2 must use each prompt's own tokens.",
+      "latent_id": 20311,
+      "s": 25.0,
+      "s_base_mean_positive_dev_activation": 25.0,
+      "steer_2s": 50.0
+    },
+    "obligation_vs_permission": {
+      "feature_id": 16557,
+      "hook_name": "blocks.8.hook_resid_pre",
+      "position_rule": "last_token",
+      "position": -1,
+      "selection_rule": "strict filter cohens_d>=1.0 and steer@10>0 (fallback cohens_d>=1.0 then eligible); score=0.55*cohens_d+0.25*diff+0.10*max(steer@10,0)+0.10*min(confound_same-similar,diff)",
+      "provisional": false,
+      "notes": "Per-prompt target/contrast tokens are defined in data/prompts.json; Stage 2 must use each prompt's own tokens.",
+      "latent_id": 16557,
+      "s": 20.0,
+      "s_base_mean_positive_dev_activation": 20.0,
+      "steer_2s": 40.0
+    }
+  }
+}

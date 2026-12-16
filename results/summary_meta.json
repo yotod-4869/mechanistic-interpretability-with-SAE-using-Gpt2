@@ -1,0 +1,6 @@
+{
+  "summary_csv": "/home/barok/Documents/Obsidian Vault/ICog/SAE-G7/results/summary_by_feature_split_family_label.csv",
+  "pair_effects_csv": "/home/barok/Documents/Obsidian Vault/ICog/SAE-G7/results/summary_pair_effects.csv",
+  "figures_dir": "/home/barok/Documents/Obsidian Vault/ICog/SAE-G7/results/figures",
+  "n_rows_input": 840
+}

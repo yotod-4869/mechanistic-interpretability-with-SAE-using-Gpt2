@@ -1,0 +1,12 @@
+{
+  "device": "cpu",
+  "torch_num_threads": 4,
+  "torch_num_interop_threads": 4,
+  "batch_size": 4,
+  "peak_rss_mb": 1907.515625,
+  "rss_before_mb": 368.48046875,
+  "rss_after_mb": 1907.515625,
+  "wall_clock_seconds": 192.6796094639999,
+  "n_rows": 840,
+  "n_features": 2
+}
